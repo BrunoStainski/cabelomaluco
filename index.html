@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Barbearia do Bruno</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Barbearia do Bruno</h1>
+
+  <div class="form">
+    <input type="text" id="nome" placeholder="Nome do cliente">
+    
+    <select id="corte">
+      <option>Corte simples</option>
+      <option>Degradê</option>
+      <option>Barba</option>
+    </select>
+
+    <button onclick="adicionar()">Agendar</button>
+  </div>
+
+  <h2>Agendamentos</h2>
+
+  <ul id="lista"></ul>
+
+  <script src="script.js"></script>
+</body>
+</html>
